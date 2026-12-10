@@ -35,7 +35,7 @@ window.TRAVEL_JOURNAL = {
     "objectPosition": "50% 38%",
     "mobileObjectPosition": "50% 50%"
   },
-  "siteUrl": "https://hongkong-macao-2023.chris-ingunbi.chatgpt.site",
+  "siteUrl": "https://ingunbi.github.io/2023-11-08-hongkong-macao",
   "hubUrl": "https://inkwon-yeonju-travels.chris-ingunbi.chatgpt.site/#journeys",
   "notes": [
     {
