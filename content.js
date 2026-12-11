@@ -35,8 +35,8 @@ window.TRAVEL_JOURNAL = {
     "objectPosition": "50% 38%",
     "mobileObjectPosition": "50% 50%"
   },
-  "siteUrl": "https://ingunbi.github.io/2023-11-08-hongkong-macao",
-  "hubUrl": "https://inkwon-yeonju-travels.chris-ingunbi.chatgpt.site/#journeys",
+  "siteUrl": "https://ingunbi.github.io/2023-11-08-hongkong-macao-pages/",
+  "hubUrl": "https://ingunbi.github.io/our-travel-journal-pages/#journeys",
   "notes": [
     {
       "title": "두 도시를 잇는 닷새",
